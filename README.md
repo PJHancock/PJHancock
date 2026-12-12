@@ -17,27 +17,27 @@ Machine Learning major (BYU, 4.00 GPA) with a research focus on reinforcement le
 - Active TS/SCI Security Clearance
 - President, BYU Data Science Association
 
-## Research & Featured Projects
+## Research Projects
 
 | Project | Description | Tech | Link |
 |---|---|---|---|
 | **Online Batch Selection & Grokking** | Benchmarked 4 online batch selection methods (Uniform, RHOLoss, DivBS, Bayesian) against grokking dynamics in Transformers and MLPs. | Python, PyTorch | [Paper](https://drive.google.com/file/d/1Jd27JEVY3jPxOSXhQLjMi-KYFXuaFXe3/view?usp=drive_link) · [Repo](https://github.com/PJHancock/Grokking.git) |
 | **RHOLoss Method Comparisons** | Identified reproducibility limitations in the RHOLoss curriculum learning method and proposed 3 novel variants, evaluated on CIFAR-10/100 with ResNet-18. | Python, PyTorch | [Paper](https://drive.google.com/file/d/19nnlh0Xkzsi1euaiV0Try8BbO-4hZgZP/view?usp=drive_link) · [Repo](https://github.com/lukegreen109/Online-Batch-Selection) |
-| **ML Model Evaluation** | Educational resource walking through how to evaluate and interpret ML model performance. | Jupyter, Python | [Repo](https://github.com/PJHancock/ML_Model_Evaluation) |
+| **LaserRL** | A continuous laser-optics puzzle environment and PPO experiment suite for studying how training-pose diversity affects solving unseen puzzles. | Python, Gymnasium | [Repo](https://github.com/PJHancock/LaserRL) · [Paper](https://drive.google.com/file/d/1Erakm6agfFDuwEpwDkTPmRdvTNO5dO4G/view?usp=sharing) · [Presentation](https://docs.google.com/presentation/d/1IzylbHsvqbIi7031ZfxesZqGdeIeRuRA/edit?usp=sharing&ouid=114438142545074573548&rtpof=true&sd=true) |
 
 ## Personal Projects
 
 | Project | Description | Tech | Link |
 |---|---|---|---|
 | **Storied** | Built AI features for a journaling app, including grounded memory summaries and on-device semantic search using sentence embeddings over locally extracted photo and video clues. | React, Swift | [Repo](https://github.com/PJHancock/Storied) |
-| **NBATracker** | Developing supervised and reinforcement-learning models to predict NBA player actions from tracking data, supported by trajectory preprocessing, action-labeling, reward signals, and interactive court-review tools. | Python, Jupyter | [Repo](https://github.com/PJHancock/NBA-Tracking) |
-| **LaserRL** | A continuous laser-optics puzzle environment and PPO experiment suite for studying how training-pose diversity affects solving unseen puzzles. | Python, Gymnasium, Stable-Baselines3 | [Repo](https://github.com/PJHancock/LaserRL) |
 | **MIMIC** | MIMIC learns manipulation skills from narrated demonstration video and retargets them onto a robot's existing skill library for execution. | Python | [Repo](https://github.com/PJHancock/Mimic) |
+| **NBATracker** | Developing supervised and reinforcement-learning models to predict NBA player actions from tracking data, supported by trajectory preprocessing, action-labeling, reward signals, and interactive court-review tools. | Python, Jupyter | [Repo](https://github.com/PJHancock/NBA-Tracking) |
 
-## Software Projects
+## Educational Resources
 
 | Project | Description | Tech | Link |
 |---|---|---|---|
+| **ML Model Evaluation** | Educational resource walking through how to evaluate and interpret ML model performance. | Jupyter, Python | [Repo](https://github.com/PJHancock/ML_Model_Evaluation) |
 | **Chess** | Fully-operational chess application built for BYU CS 240. | Java | [Repo](https://github.com/PJHancock/chess) |
 | **Introduction to Parsing** | Walkthrough of parsing fundamentals for those learning compiler/parser design. | C++ | [Repo](https://github.com/PJHancock/Introduction-to-parsing) |
 
